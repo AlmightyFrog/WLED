@@ -1,0 +1,7 @@
+{
+  "name": "rotary_encoder_tree",
+  "build": { "libArchive": false },
+  "dependencies": {
+    "poelstra/MultiButton": "^1.3.0"
+  }
+}
